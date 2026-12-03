@@ -1,0 +1,41 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model CadastroProdutos.Models.Produto
+
+<h1>Cadastrar Produto</h1>
+
+<form action="@(Model.Id == 0 ? "/Produtos/Create" : "/Produtos/Edit")" method="post">
+    <input type="hidden" name="Id" value="@Model.Id" />
+    <div class="mb-3">
+        <label for="Nome" class="form-label">Nome</label>
+        <input type="text" id="Nome" name="Nome" class="form-control" value="@Model.Nome" />
+        <span class="text-danger">
+            @Html.ValidationMessage("Nome")
+        </span>
+    </div>
+    <div class="mb-3">
+        <label for="Marca" class="form-label">Marca</label>
+        <input type="text" id="Marca" name="Marca" class="form-control" value="@Model.Marca" />
+        <span class="text-danger">
+            @Html.ValidationMessage("Marca")
+        </span>
+    </div>
+    <div class="mb-3">
+        <label for="Quantidade" class="form-label">Quantidade</label>
+        <input type="number" id="Quantidade" name="Quantidade" class="form-control" value="@Model.Quantidade"/>
+        <span class="text-danger">
+            @Html.ValidationMessage("Quantidade")
+        </span>
+    </div>
+    <div class="mb-3">
+        <label for="Valor" class="form-label">Valor</label>
+        <input type="text" id="Valor" name="Valor" class="form-control" value="@Model.Valor"/>
+        <span class="text-danger">
+            @Html.ValidationMessage("Valor")
+        </span>
+    </div>
+    <button type="submit" class="btn btn-primary">
+        @(Model.Id == 0 ? "Cadastrar" : "Salvar alterações")
+    </button>
+</form>

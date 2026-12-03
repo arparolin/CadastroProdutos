@@ -1,0 +1,18 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model CadastroProdutos.Models.Produto
+
+<h1>Excluir Produto</h1>
+
+<p>Tem certeza de que deseja excluir este produto?</p>
+
+<p><strong>Nome:</strong> @Model.Nome</p>
+<p><strong>Marca:</strong> @Model.Marca</p>
+
+<form action="/Produtos/Delete" method="post">
+    <input type="hidden" name="Id" value="@Model.Id" />
+
+    <button type="submit" class="btn btn-danger">Confirmar exclusão</button>
+    <a href="/Produtos/Index" class="btn btn-secondary">Cancelar</a>
+</form>
