@@ -9,33 +9,37 @@
     <input type="hidden" name="Id" value="@Model.Id" />
     <div class="mb-3">
         <label for="Nome" class="form-label">Nome</label>
-        <input type="text" id="Nome" name="Nome" class="form-control" value="@Model.Nome" />
+        <input type="text" id="Nome" name="Nome" class="cxTexto cxTexto-50" maxlength="50" value="@Model.Nome" />
         <span class="text-danger">
             @Html.ValidationMessage("Nome")
         </span>
     </div>
     <div class="mb-3">
         <label for="Marca" class="form-label">Marca</label>
-        <input type="text" id="Marca" name="Marca" class="form-control" value="@Model.Marca" />
+        <input type="text" id="Marca" name="Marca" class="cxTexto cxTexto-50" maxlength="30" value="@Model.Marca" />
         <span class="text-danger">
             @Html.ValidationMessage("Marca")
         </span>
     </div>
-    <div class="mb-3">
-        <label for="Quantidade" class="form-label">Quantidade</label>
-        <input type="number" id="Quantidade" name="Quantidade" class="form-control" value="@Model.Quantidade"/>
-        <span class="text-danger">
-            @Html.ValidationMessage("Quantidade")
-        </span>
+    <div class="linhaCampos">
+        <div class="mb-3">
+            <label for="Quantidade" class="form-label">Quantidade</label>
+            <input type="number" id="Quantidade" name="Quantidade" class="cxTexto cxTexto-50" value="@Model.Quantidade"/>
+            <span class="text-danger">
+                @Html.ValidationMessage("Quantidade")
+            </span>
+        </div>
+        <div class="mb-3">
+            <label for="Valor" class="form-label">Valor</label>
+            <input type="text" id="Valor" name="Valor" inputmode="decimal" class="cxTexto cxTexto-50" value="@Model.Valor"/>
+            <span class="text-danger">
+                @Html.ValidationMessage("Valor")
+            </span>
+        </div>
     </div>
-    <div class="mb-3">
-        <label for="Valor" class="form-label">Valor</label>
-        <input type="text" id="Valor" name="Valor" class="form-control" value="@Model.Valor"/>
-        <span class="text-danger">
-            @Html.ValidationMessage("Valor")
-        </span>
-    </div>
-    <button type="submit" class="btn btn-primary">
+    <button type="submit" class="btnApprove">
         @(Model.Id == 0 ? "Cadastrar" : "Salvar alterações")
     </button>
+    <a href="/Produtos/Index" class="btnCancel">Cancelar</a>
 </form>
+<script src="~/js/validacao.js" asp-append-version="true"></script>
