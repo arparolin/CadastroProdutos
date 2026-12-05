@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+.btnSave {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5em;
+    padding: 11px 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #ffffff;
+    background: #4f46e5;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .11999999999999999555910790149937383830547332763671875);
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 150ms ease, box-shadow 150ms ease, filter 150ms ease;
+}
+
+    .btnSave:hover {
+        filter: brightness(0.92000000000000003996802888650563545525074005126953125);
+    }
+
+    .btnSave:active {
+        transform: scale(0.979999999999999982236431605997495353221893310546875);
+        transition-duration: 75ms;
+    }
+
+    .btnSave:focus-visible {
+        outline: 3px solid #4f46e5;
+        outline-offset: 3px;
+    }
+
+@media (prefers-reduced-motion: reduce) {
+    .btnSave {
+        transition: none;
+        animation: none;
+    }
+}
+
+
+.btnCancel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5em;
+    padding: 11px 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #0f172a;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 150ms ease, box-shadow 150ms ease, filter 150ms ease;
+}
+
+    .btnCancel:hover {
+        filter: brightness(0.95999999999999996447286321199499070644378662109375);
+    }
+
+    .btnCancel:active {
+        transform: scale(0.979999999999999982236431605997495353221893310546875);
+        transition-duration: 75ms;
+    }
+
+    .btnCancel:focus-visible {
+        outline: 3px solid #64748b;
+        outline-offset: 3px;
+    }
+
+@media (prefers-reduced-motion: reduce) {
+    .btnCancel {
+        transition: none;
+        animation: none;
+    }
+}
+
+.btnDelete {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5em;
+    padding: 11px 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #ffffff;
+    background: #dc2626;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .11999999999999999555910790149937383830547332763671875);
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 150ms ease, box-shadow 150ms ease, filter 150ms ease;
+}
+
+    .btnDelete:hover {
+        filter: brightness(0.92000000000000003996802888650563545525074005126953125);
+    }
+
+    .btnDelete:active {
+        transform: scale(0.979999999999999982236431605997495353221893310546875);
+        transition-duration: 75ms;
+    }
+
+    .btnDelete:focus-visible {
+        outline: 3px solid #dc2626;
+        outline-offset: 3px;
+    }
+
+@media (prefers-reduced-motion: reduce) {
+    .btnDelete {
+        transition: none;
+        animation: none;
+    }
+}
+
+.btnApprove {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5em;
+    padding: 11px 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #ffffff;
+    background: #16a34a;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .11999999999999999555910790149937383830547332763671875);
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 150ms ease, box-shadow 150ms ease, filter 150ms ease;
+}
+
+.btn__icon {
+    display: inline-block;
+    transition: transform 150ms ease;
+}
+
+.btnApprove:hover {
+    filter: brightness(0.92000000000000003996802888650563545525074005126953125);
+}
+
+.btnApprove:active {
+    transform: scale(0.979999999999999982236431605997495353221893310546875);
+    transition-duration: 75ms;
+}
+
+.btnApprove:focus-visible {
+    outline: 3px solid #16a34a;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btnApprove,
+    .btn__icon {
+        transition: none;
+        animation: none;
+    }
+}
+/* aqui */
+
+
+.btnEdit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5em;
+    padding: 11px 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #1e293b;
+    background: #facc15;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .11999999999999999555910790149937383830547332763671875);
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 150ms ease, box-shadow 150ms ease, filter 150ms ease;
+}
+
+    .btnEdit:hover {
+        filter: brightness(0.92000000000000003996802888650563545525074005126953125);
+    }
+
+    .btnEdit:active {
+        transform: scale(0.979999999999999982236431605997495353221893310546875);
+        transition-duration: 75ms;
+    }
+
+    .btnEdit:focus-visible {
+        outline: 3px solid #eab308;
+        outline-offset: 3px;
+    }
+
+@media (prefers-reduced-motion: reduce) {
+    .btnEdit {
+        transition: none;
+        animation: none;
+    }
+}

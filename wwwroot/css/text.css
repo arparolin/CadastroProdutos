@@ -1,0 +1,44 @@
+.cxTexto {
+    width: 100%;
+    padding: 10px 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: #1e293b;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 32px;
+    outline: none;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+    .cxTexto:focus {
+        border-color: #4f46e5;
+        box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+    }
+
+.cxTexto:disabled {
+    background: #f1f5f9;
+    cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cxTexto {
+        transition: none;
+    }
+}
+.cxTexto-50 {
+    width: 50%;
+}
+
+.cxTexto-25 {
+    width: 25%;
+}
+
+.linhaCampos {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+.linhaCampos > div {
+     flex: 0 0 50%;
+}

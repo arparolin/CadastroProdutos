@@ -1,0 +1,30 @@
+.tabelaProdutos {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #1e293b;
+    margin-top: 20px;
+}
+    .tabelaProdutos thead {
+        background: #818cf8;
+        color: #ffffff;
+    }
+
+ .tabelaProdutos th {
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+ }
+ .tabelaProdutos td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tabelaProdutos tbody tr:hover {
+    background: #cbd5e1;
+}
+
+.tabelaProdutos tbody tr:nth-child(even) {
+    background: #e2e8f0;
+}
